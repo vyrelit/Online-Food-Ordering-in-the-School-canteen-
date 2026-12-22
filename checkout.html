@@ -3,10 +3,10 @@
     <meta charset="utf-8">
     <meta name="viewport"content="width=device-width,initial-scale=1">
     <head>
-        <link rel="stylesheet" type="text/css" href="css/style.css">
-    
+        <link rel="stylesheet" type="text/css" href="css/checkoutstyle.css">
+    <script src="js/checkout.js" defer></script>
         
-        <body bgcolor="#fdf3e7;">
+        <body bgcolor="beige;">
              
             
             <h1>CHECKOUT</h1>
@@ -30,29 +30,29 @@
                  <div class="right">
                      <div class="form-container">
                         <div class="forms-row">
-              <form>
+              <form id="checkoutForm">
                <div class="row"></div>
                <h2>payment details</h2>
                <div>
                  <img src="images/student.jfif" alt="logo" class="field-logo">
                 <label for="STUDENT NAME">STUDENT NAME</label>
                 <br>
-                <input type="text" name=""><br><br>
+                <input type="text" id="STUDENTNAME"><br><br>
                 </div>
 
                 <div>
                     <img src="images/registration1.jfif" alt="logo" class="field-logo">
                 <label for="REGISTRATION NUMBER">REGISTRATION NUMBER</label>
                 <br>
-                <input type="text" name=""><br><br>
+                <input type="text" id="REGISTRATIONNUMBER" ><br><br>
                 </div>
                 <div>
                     <img src="images/download (1).jfif" alt="logo" class="field-logo">
                 <label for="PAYMENT METHOD">PAYMENT METHOD</label>
                 <br>
                 
-                <select>
-                    <option>m-pesa</option>type="text/css" href="css/style.css">
+                <select id="PAYMENTMETHOD" >
+                    <option>m-pesa</option>
 
                     <Option>pre-paid card</Option>
                     <option>airtel money</option>
@@ -62,11 +62,12 @@
                 <div>
                      <img src="images/download.jfif" alt="logo" class="field-logo">
                 <label for="PHONE NUMBER">PHONE NUMBER</label><br><br>
-                 <input type="tel" name=""><br><br>
+                 <input type="tel" id="PHONENUMBER" ><br><br>
                  </div>
 
                   <div class="row"></div>
                     <button type="submit" >pay now</button> 
+                    <p id="message" style="display: block; color:black; background: greenyellow; padding: 10px; margin-top:15px"></p>
 
             </form>
             <form>
@@ -103,3 +104,8 @@
     </head>
     
 </html>
+
+      
+             
+            
+        
